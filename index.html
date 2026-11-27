@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hatsune Miku Fan Site — Trang chủ</title>
+  <meta name="description" content="Fan site phi thương mại giới thiệu Hatsune Miku: giọng hát ảo của Crypton Future Media, âm nhạc do cộng đồng sáng tạo và hòa nhạc hologram.">
+  <meta name="theme-color" content="#39C5BB">
+  <!-- Google Fonts: tối đa 2 font, luôn có font dự phòng trong CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua tới nội dung chính</a>
+
+  <!-- ===== HEADER + MENU ĐIỀU HƯỚNG ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="icon-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8.5-5.4-8.5-11A4.8 4.8 0 0 1 12 6.6 4.8 4.8 0 0 1 20.5 10c0 5.6-8.5 11-8.5 11z"/></svg>
+        <span>Miku Fan Site</span>
+      </a>
+
+      <!-- Nút hamburger (chỉ hiện trên mobile, điều khiển bằng JS thuần) -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-chinh" aria-label="Mở menu điều hướng">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <nav id="menu-chinh" class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+          <li><a href="profile.html">Hồ sơ</a></li>
+          <li><a href="gallery.html">Thư viện ảnh</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung">
+    <!-- ===== HERO ===== -->
+    <section class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Virtual singer · CV01</p>
+        <h1>Hatsune Miku <span class="jp">(初音ミク)</span></h1>
+        <p class="slogan">“Âm thanh đầu tiên của tương lai” — một giọng hát ảo, hàng triệu người cùng sáng tạo.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="profile.html">Xem hồ sơ</a>
+          <a class="btn btn-ghost" href="gallery.html">Thư viện ảnh</a>
+        </div>
+      </div>
+
+      <!-- Khung ảnh có nền gradient dự phòng nếu chưa bỏ file vào /images/ -->
+      <figure class="media hero-media reveal">
+        <img src="images/cc2a67938ac5cde0cea74c4625941441.jpg" alt="Minh họa Hatsune Miku với tóc twin-tail dài màu xanh ngọc" width="1200" height="1500" decoding="async">
+        <figcaption class="media-note">Ảnh minh họa: images/miku-hero.jpg</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== GIỚI THIỆU NGẮN ===== -->
+    <section class="section container reveal" aria-labelledby="tieu-de-gioi-thieu">
+      <h2 id="tieu-de-gioi-thieu">Miku là ai?</h2>
+      <p>Hatsune Miku là một giọng hát ảo (virtual singer) do công ty Crypton Future Media tại Nhật Bản phát triển, ra mắt ngày 31/08/2007. Người dùng nhập lời và giai điệu vào phần mềm, còn “Miku” đảm nhận phần thể hiện giọng hát. Từ một sản phẩm âm nhạc, cô dần trở thành biểu tượng văn hóa đại chúng gắn với tên tuổi Crypton Future Media.</p>
+      <p>Điểm thú vị là Miku không có một “bài hát gốc” duy nhất: kho nhạc của cô lớn lên mỗi ngày nhờ hàng chục nghìn nhà sản xuất độc lập trên khắp thế giới.</p>
+    </section>
+
+    <!-- ===== 3 CARD NỔI BẬT ===== -->
+    <section class="section container" aria-labelledby="tieu-de-noi-bat">
+      <h2 id="tieu-de-noi-bat" class="reveal">Ba điều làm nên Miku</h2>
+      <div class="card-grid">
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zm-7 8a7 7 0 0 0 14 0h-2a5 5 0 0 1-10 0H5zm6 8h2v2h-2z"/></svg>
+          </span>
+          <h3>Giọng hát ảo</h3>
+          <p>Giọng được dựng từ dữ liệu thu âm của diễn viên lồng tiếng Saki Fujita, chạy trên công nghệ tổng hợp giọng hát Vocaloid của Yamaha.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 3v10.6A3.5 3.5 0 1 0 11 17V7h7V3H9z"/></svg>
+          </span>
+          <h3>Âm nhạc do cộng đồng sáng tác</h3>
+          <p>Nhạc sĩ nghiệp dư lẫn chuyên nghiệp đều có thể dùng Miku. Nhiều bài hát nổi tiếng toàn cầu bắt đầu từ những bản đăng tải tự do trên mạng.</p>
+        </article>
+
+        <article class="card reveal">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.2 5.6L20 9l-4.4 3.6L17 19l-5-3.2L7 19l1.4-6.4L4 9l5.8-1.4z"/></svg>
+          </span>
+          <h3>Hòa nhạc “hologram”</h3>
+          <p>Miku xuất hiện trên sân khấu thật bằng hình chiếu trong suốt, hát cùng ban nhạc sống trong các chuỗi chương trình như Magical Mirai và Miku Expo.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER + GHI CHÚ BẢN QUYỀN ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="copyright">Trang web fan-made, phi thương mại, phục vụ mục đích học tập. Hatsune Miku là nhân vật thuộc bản quyền Crypton Future Media, INC. Hình ảnh thuộc về tác giả gốc.</p>
+      <p class="foot-links"><a href="index.html">Trang chủ</a> · <a href="profile.html">Hồ sơ</a> · <a href="gallery.html">Thư viện ảnh</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

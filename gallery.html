@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thư viện ảnh Hatsune Miku — Fan site học tập</title>
+  <meta name="description" content="Thư viện 6 ảnh minh họa Hatsune Miku với lightbox xem phóng to, kèm ghi chú bản quyền và nguồn tham khảo chính thức.">
+  <meta name="theme-color" content="#39C5BB">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#noi-dung">Bỏ qua tới nội dung chính</a>
+
+  <!-- ===== HEADER + MENU ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="icon-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8.5-5.4-8.5-11A4.8 4.8 0 0 1 12 6.6 4.8 4.8 0 0 1 20.5 10c0 5.6-8.5 11-8.5 11z"/></svg>
+        <span>Miku Fan Site</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-chinh" aria-label="Mở menu điều hướng">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav id="menu-chinh" class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="profile.html">Hồ sơ</a></li>
+          <li><a href="gallery.html" aria-current="page">Thư viện ảnh</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung">
+    <section class="page-head container reveal">
+      <p class="eyebrow">Thư viện ảnh</p>
+      <h1>Bộ sưu tập Miku</h1>
+      <p>Bấm vào một ảnh để phóng to. Trong khung xem lớn: nút đóng, bấm ra ngoài hoặc phím <kbd>Esc</kbd> để thoát, phím <kbd>←</kbd> <kbd>→</kbd> để chuyển ảnh.</p>
+    </section>
+
+    <!-- ===== LƯỚI 6 ẢNH (CSS Grid) ===== -->
+    <section class="section container" aria-labelledby="tieu-de-luoi-anh">
+      <h2 id="tieu-de-luoi-anh" class="sr-only">Danh sách ảnh</h2>
+      <div class="gallery-grid" id="luoi-anh">
+        <figure class="g-item reveal">
+          <button class="g-btn media" type="button" data-index="0" aria-label="Phóng to ảnh 1: chân dung Miku tóc twin-tail xanh ngọc">
+            <img src="images/174766e24bd761a9cd4f251c3fa26c43.jpg" alt="Chân dung Hatsune Miku với hai bím tóc dài màu xanh ngọc" width="900" height="900" loading="lazy" decoding="async">
+          </button>
+          <figcaption>01 · Chân dung twin-tail</figcaption>
+        </figure>
+
+        <figure class="g-item reveal">
+          <button class="g-btn media" type="button" data-index="1" aria-label="Phóng to ảnh 2: Miku selfie">
+            <img src="images/download (1).png" alt="Hình chiếu Hatsune Miku biểu diễn trên sân khấu hòa nhạc" width="900" height="900" loading="lazy" decoding="async">
+          </button>
+          <figcaption>02 · Sân khấu hòa nhạc</figcaption>
+        </figure>
+
+        <figure class="g-item reveal">
+          <button class="g-btn media" type="button" data-index="2" aria-label="Phóng to ảnh 3: Miku phong cách chibi dễ thương">
+            <img src="images/cd65bd46afd78bb48c3e353d40b42508.jpg" alt="Hatsune Miku vẽ theo phong cách chibi nhỏ nhắn, dễ thương" width="900" height="900" loading="lazy" decoding="async">
+          </button>
+          <figcaption>03 · Chibi dễ thương</figcaption>
+        </figure>
+
+        <figure class="g-item reveal">
+          <button class="g-btn media" type="button" data-index="3" aria-label="Phóng to ảnh 4: Miku với trang phục đặc biệt">
+            <img src="images/b11979e44a099fc563fa19d5291a96aa.jpg" alt="Hatsune Miku trong trang phục mùa hè tông hồng pastel" width="900" height="900" loading="lazy" decoding="async">
+          </button>
+          <figcaption>04 · Trang phục pastel</figcaption>
+        </figure>
+
+        <figure class="g-item reveal">
+          <button class="g-btn media" type="button" data-index="4" aria-label="Phóng to ảnh 5: Miku bên phòng thu">
+            <img src="images/aeb088109dfd1fe3383e6bc7fd6cb72a.jpg" alt="Hatsune Miku đứng cạnh micro trong phòng thu âm" width="900" height="900" loading="lazy" decoding="async">
+          </button>
+          <figcaption>05 · Phòng thu</figcaption>
+        </figure>
+
+        <figure class="g-item reveal">
+          <button class="g-btn media" type="button" data-index="5" aria-label="Phóng to ảnh 6: Miku giữa nền trời xanh">
+            <img src="images/a63e474a652c6fcbf45aa7e31848b63a.jpg" alt="Hatsune Miku giữa nền trời sao cùng các nốt nhạc trang trí" width="900" height="900" loading="lazy" decoding="async">
+          </button>
+          <figcaption>06 · Trời sao &amp; nốt nhạc</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== GHI CHÚ BẢN QUYỀN ===== -->
+    <section class="section container reveal" aria-labelledby="tieu-de-ban-quyen">
+      <h2 id="tieu-de-ban-quyen">Ghi chú bản quyền</h2>
+      <div class="note-card">
+        <p>Toàn bộ ảnh trong thư viện là hình minh họa nhân vật Hatsune Miku, thuộc về tác giả gốc và Crypton Future Media, INC. Trang chỉ trưng bày ở mức phi thương mại để học tập, không bán, không dùng cho quảng cáo và không nhận là tác giả của các hình này.</p>
+        <p>Khi nộp bài hoặc đưa lên hosting, hãy ghi rõ nguồn từng ảnh và ưu tiên ảnh bạn tự vẽ, ảnh được tác giả cho phép dùng lại, hoặc ảnh placeholder tự tạo.</p>
+      </div>
+    </section>
+
+    <!-- ===== NGUỒN THAM KHẢO ===== -->
+    <section class="section container reveal" aria-labelledby="tieu-de-nguon">
+      <h2 id="tieu-de-nguon">Nguồn tham khảo</h2>
+      <ul class="ref-list">
+        <li><strong>Crypton Future Media</strong> — trang chính thức của nhà phát triển (mục Hatsune Miku).</li>
+        <li><strong>Piapro</strong> — nền tảng chia sẻ sáng tác của Crypton, nơi cộng đồng đăng nhạc, tranh và lời.</li>
+        <li><strong>Wikipedia</strong> — bài viết “Hatsune Miku”, dùng để đối chiếu mốc thời gian và thông số.</li>
+      </ul>
+      <p class="small">Nội dung trên trang được tự diễn đạt lại, không sao chép nguyên văn từ các nguồn trên.</p>
+    </section>
+  </main>
+
+  <!-- ===== LIGHTBOX (JS thuần trong js/main.js) ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to" hidden>
+    <button class="lb-close" type="button" aria-label="Đóng khung xem ảnh">&times;</button>
+    <button class="lb-prev" type="button" aria-label="Ảnh trước">&#8249;</button>
+    <figure class="lb-stage">
+      <img class="lb-img" src="" alt="">
+      <figcaption class="lb-caption"></figcaption>
+    </figure>
+    <button class="lb-next" type="button" aria-label="Ảnh sau">&#8250;</button>
+    <p class="lb-count" aria-live="polite"></p>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="copyright">Trang web fan-made, phi thương mại, phục vụ mục đích học tập. Hatsune Miku là nhân vật thuộc bản quyền Crypton Future Media, INC. Hình ảnh thuộc về tác giả gốc.</p>
+      <p class="foot-links"><a href="index.html">Trang chủ</a> · <a href="profile.html">Hồ sơ</a> · <a href="gallery.html">Thư viện ảnh</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
